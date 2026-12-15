@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "/lyric-grid"
+  to = "/lyric-grid/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lyric-grid/*"
+  to = "https://cooooldwind.github.io/lyric-grid/:splat"
+  status = 200
+  force = true
