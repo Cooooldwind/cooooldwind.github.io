@@ -1,7 +1,7 @@
 [[redirects]]
   from = "/lyric-grid"
-  to = "/lyric-grid/"
-  status = 301
+  to = "https://cooooldwind.github.io/lyric-grid/"
+  status = 200
   force = true
 
 [[redirects]]
