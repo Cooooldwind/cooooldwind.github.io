@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fb7ff"/>
+      <stop offset="0.55" stop-color="#a9c8fa"/>
+      <stop offset="1" stop-color="#dfe9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1000" cy="160" r="220" fill="#ffffff" opacity="0.18"/>
+  <circle cx="180" cy="780" r="260" fill="#ffffff" opacity="0.14"/>
+  <text x="600" y="430" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="64" font-weight="600" fill="#ffffff">原图暂缺</text>
+  <text x="600" y="500" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="30" fill="#ffffff" opacity="0.92">图片原链接已失效</text>
+</svg>
